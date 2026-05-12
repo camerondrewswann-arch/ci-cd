@@ -1,0 +1,19 @@
+# 5-Minute Presentation Script
+
+## 1. Introduction
+Hello, my name is Cameron Swann, and this is my React E-Commerce application with Test-Driven Development and a full CI/CD pipeline.
+
+## 2. What the Project Does
+This application allows users to browse products, add items to a shopping cart, and place orders. It solves the problem of managing an online shopping experience in a responsive web application.
+
+## 3. How It Works
+The front end is built with React. Unit tests verify individual components like ProductCard and Cart. An integration test confirms that adding a product updates the cart. GitHub Actions automatically runs tests and builds the application whenever code is pushed to the main branch.
+
+## 4. CI/CD Pipeline
+If all tests pass, the workflow deploys the application automatically to Vercel. This ensures that only stable code reaches production.
+
+## 5. Live Demo
+Show the product page, add an item to the cart, run `npm test`, display a successful GitHub Actions run, and open the live Vercel site.
+
+## 6. Conclusion
+This project demonstrates TDD, automated testing, continuous integration, and continuous deployment in a modern React application.
